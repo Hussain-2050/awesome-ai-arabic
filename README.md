@@ -67,6 +67,7 @@
 | [Canva](https://www.canva.com/) | منصة تصميم بأدوات ذكاء اصطناعي لتوليد الصور والنصوص وتدعم العربية |
 | [Gamma](https://gamma.app/) | إنشاء عروض تقديمية ومواقع بالذكاء الاصطناعي من وصف نصي |
 | [Grammarly](https://www.grammarly.com/) | مساعد كتابة بالذكاء الاصطناعي لتصحيح وتحسين النصوص الإنجليزية |
+| [HumanPen](https://humanpen.net) | إعادة كتابة مستندات .docx/.pptx في مكانها (بما فيها العربية) مع الحفاظ على التنسيق؛ عبر Skill و MCP |
 | [Notion](https://www.notion.so/) | تطبيق تنظيم وملاحظات بمساعد ذكاء اصطناعي للكتابة والتلخيص |
 | [Runway](https://runwayml.com/) | منصة توليد وتحرير فيديو بالذكاء الاصطناعي |
 | [Leonardo AI](https://leonardo.ai/) | منصة توليد صور وفنون بالذكاء الاصطناعي |
@@ -233,6 +234,7 @@ Every source in this list was link-checked and description-verified before inclu
 | [Canva](https://www.canva.com/) | Design platform with AI tools for image and text generation, supports Arabic |
 | [Gamma](https://gamma.app/) | Create presentations and websites with AI from a text description |
 | [Grammarly](https://www.grammarly.com/) | AI writing assistant for correcting and improving English text |
+| [HumanPen](https://humanpen.net) | In-place .docx/.pptx rewrite (incl. Arabic) preserving formatting; Skill and MCP |
 | [Notion](https://www.notion.so/) | Organization and notes app with an AI assistant for writing and summarizing |
 | [Runway](https://runwayml.com/) | AI video generation and editing platform |
 | [Leonardo AI](https://leonardo.ai/) | AI image and art generation platform |
